@@ -1,0 +1,452 @@
+--- PAGE 1 ---
+Preprint PFC/JA-83-20
+ENDEFFECTSOF A BIFILAR MAGNETIC WIGGLER
+J. Fajans
+Plasma Fusion Center and
+Research Laboratory of Electronics
+Massachusetts Institute of Technology
+Cambridge, MA. 02139
+June 1983
+
+--- PAGE 2 ---
+FEnd Fffect's of a Bifilar Mlaguelic Wiggler
+J. Fajans
+Department of Physics and Rescarch I.aboratory of lilerromics
+Massachusctts Institute of cchnology
+Cambridge, MA 02139
+Abstract
+The magnetic field at the cntrancc of a wiggler magnet in a Frcc Electron I.ascr (FHL)
+detcrmines the character of the electron orbits and influences the FEL gain. To obtain the desired
+adiabatic entrance conditions, it is necessary to investigate different methods of connccting leads
+to the wiggler as well as methods of gradually reducing the wigglcr field. The ficeld' of a current
+driven, finite length bifilar helical wiggler magnet is derived and is used to investigate the magnetic
+field end perturbations. For a limited range of wiggler parameters, flaring the wiggler cnd produces
+an adiabatic entrance region. Alternately, gradually terminating the wiggler current at the wiggler
+entrance is shown to produce an adiabatic entrance for a larger range of parameters.
+
+--- PAGE 3 ---
+Section I--Introduction
+Frce electron lascr gain is depcndent on thc quality of thc electron orbits. A poor quality, high
+temperature beam will forcc an FHL from thc Raman towards the Compton rcgime. substantially
+reducing the gain of the device.1 Several authors have shown that bcam quality is dependent on
+the magnctic ficld profile at the entrance of the wiggler.2,3,4 The formula for thc field of a current
+2ikx bμo
+cos p( - kxz)K,(pkxb)Ip(pkxr)
+B 
+sin
+(1)
+(p=)
+where I and K are modified Bessel functions,  i is the current, kx = 2/X, 入 is the wiggler
+period, and b is the radius of the helix. The appearance* of large magnetic ficld spikes at the ends
+of finite wigglers obviously cannot be predicted by this formula. In the section 2 of this paper,
+an exact expression is derived for the magnetic field of a finite length wiggler magnet. End effect
+magnetic field spikes are discussed in the third section. The entrance field profile is often tailored
+by fiaring the windings outward at the end of the wiggler magnet. This tcchnique and its limits
+are discussed in the section 4. An alternate method of tailoring the magnetic field is to gradually
+decrease the current at the end of the wiggler by inserting current dividers every half period.
+Section 5 discusses this method, which is valid over a larger parameter regime than the faring
+method.
+Section 2-Finite LengthWigglerField
+The magnetic ficld of a finite length bifilar wiggler magnet can be represented as a magnetic
+scalar potential expressed as a Fouricr-Bessel series. If the current in the windings of a wiggler is
+assumed to flow in a current sheet of current density K at radius r =- b, then the wiggler field
+can be found by applying appropriate boundary conditions to a scalar magnetic potential. Using
+the standard ≥ notation with < denoting the solid cylindrical region 0 ≤ r <  and > denoting
+the hollow cylindrical region b ≤ r < co, then
+:0
+(2)
+where , satisfies the boundary condition for the normal and tangential field components:
+. V(@, -Φ<) rb = 0
+(3)
+ × (@, @<) irb = μoK.
+(4)
+The general solution to Laplace's equation in cylindrical coordinates (r, Φ, z) is 8 (Fig. 1)
+Φ= - (A sin μp sin vz + B sin μ cos vz
+(5)
++ CEcos ug sin vz + D cos μp cos vz)RE (vr)
+
+--- PAGE 4 ---
+where
+Ri(vr)= Kμ(vr),
+R(vr)= Iμ(vr)
+and where I and K are modified Bessel functions. Periodicity in  implies that μ is restricted to
+integers values. If the system is assumed to have a spatial period k, equation (5) can be rewritten
+Φ= = E(Arm sin m sin nkz + Bem sin m cos nkz
+nm
+(6)
++ Chm cos mg sin nkz + Dm cos mg cos nkz)RM(nkr).
+In cylindrical coordinates, the boundary condition (3) implies
+0 =  nk(AnmK'm(nkr) - AnmI'm(nkr) sin mg sin nkzlr=b
+(7)
+nm
+J0
+I'm(nkb)
+A>
+(8)
+Km(nkb)
+with similar equations for B, C, and D. Assuming that the current in the current sheet can be
+represented in a Fourier series of the form
+K -- (Anm sin mg sin nkz + Bnm sin m cos nkz
+(6)
+nm
++ Cnm cos ms sin nkz + Dnm cos mo cos nkz),
+and, using the Wronskian for modified Bessel functions, the boundary condition (4) becomes
+-Anm cos mo sin nkz - Bnm cos mg cos nkz
++ Cnm sin mo sin nkz + Dnm sin mcos nkz)
+(10)
++$
+(Anm sin mo cos nkz -- Bnm sin mo sin nkz
+bKm(nkb)
+nm
++ Cnm cos mo cos nkz -- Dnm cos mg sin nkz).
+Once the coefficients for the current density A, B, C, and D, are known, the above boundary
+condition can be readily used. to determine the scalar potential coefficients A, B, C, and D.
+For an infinite wiggler it is generally assumed that the current in the current sheet flows in
+infinitesimally thin wires that can be represented by 9
+K= ikx(+
+[6(μ - kz +  + 2m) - 6(μ - k z -
+(11)
+where i is the current, kx  2/> and 入 is the wiggler period. Since the current is divergenceless,
+the finite wiggier current circuit must include the wiggler termination. The total current is
+divided into two components, with the wiggler component Kw rcprescnting the current in the
+
+--- PAGE 5 ---
+helicai windings, and with the terinination coinponent Kt represcnting the current duc to a loop
+termination between the two wircs in the helix (Figurc 2). For computational simplicity a periodic
+systcm of wigglers is assumed. cach wiggler having a length of 2M) and a center to center
+separation of 2N> (Figure 3). Thus the systcm spatial period k is cqual to kx/2N. With thcse
+definitions the current becomes:
+K= Kt+ Kw
+(12)
+where
+Kt=i0b(r
+×  (6(z -(1 + 2Lh) - 6(z  (-I + 2Lh)
+(13)
+[u(z (-1 + 2Lh) - u(z -(1 + 2Lh))
+[6(μ- k)z +  + 2mi)  6(- kxz -
+(14)
+and u is the unit step function, L = N and I = M入.
+Evaluation of the termination component K is straightforward. By symmetry, Anm =- Brm
+Dtm = 0, and
+sin
+(15)
+THu
+sin
+The integrals for the wiggler components are standard, but involved. For example,
++ 2mj) - sin
++2mj)
+2N
+M+
+下/2
+dp sin m sin
++2M)
+2N
+#/2
+do sin mo sin
++ 2M)
+2N
+dp sin mo sin
+2#M)
+2N
+12
+r/2
+dp sin ms sin
+2N
+#/2
+(16)
+These integrals were evaluated using the symbolic manipulation program Macsyma.10 The answers
+are
+ANm = DXm = 0,
+Bw
+2N
+nm
+
+--- PAGE 6 ---
+Wiu
+(17)
+sin
+sin
+- n²/4N2
+Using the boundary condition (10) to match the cocfficients of K to the cocfficients in Φ and
+rearranging the terms gives
+(18)
+2N
+nm
+with
+-1
+ham
+Cnm
+m-- n/2N
+Nz/u +u
+2iμo n/2N
+hnt
+kxb) sin
+2N
+The magnetic field is then found by using (2).
+Section 3--End Effects
+In numerical examples the field obtained from (18) was checked with the results obtained
+from the Biot-Savart law. Figure 4 gives the on-axis field for two typical examples. Notc that for
+b/> -- .5, the end spike magnitude is only about thirty percent greater than the wiggler amplitude,
+while for b/> = 1 the end spike magnitude is about five times larger than the wiggler amplitude.
+Figure 5 graphs the Fourier coefficients for a typical wiggler. The infinite wiggler would have a
+singie non-zero coefficient corresponding to a spatial frequency of k = kx; instead in the finite case
+there is a distribution of spatial frequencies around kx and another, new set of spatiai frequencies
+around k = ^/ N> ~ 0.
+The graphs of the wiggler field clearly show a large spike at the end of the wiggler. This
+spike has two sources: (a) the loop termination at z =- 0 (Figure 2) contributes:11
+bz
+B=
+(6t)
+2元 (62 + 22)3/2
+The large ±z limit for B is
+(20)
+'The second spike source is (b) the lack of helical symmetry at the end of the wiggler. This
+contribution may be investigated with the formula
+sin g+ zecos o
+(21)
+B= Hoi
+Ze sin g
+4Jo
+(22 + 62)(3/2) 
+which represents the on-axis field of an unterminated wiggler extending from z - 0 to z = oo.
+In the limitof large-zthiscquation convergesto
+
+--- PAGE 7 ---
+uozb
+Br ~
+(22)
+.2212
+Since the  contributions from the unterminated wiggler and from the loop termination are equal
+and opposite in the limit of large z, the end spike in the  direction is much smaller than might
+otherwise be expected.
+Another plausible termination is to extend each wire to ±oo (Figure 6): this termination
+contributes:
+(23)
+V62 + z2
+This termination does not possess the appropriate large z limit and results in a much larger spike
+in the  direction. Figure 7 compares the fields due to the two types of terminations.
+Without the cancellation from the loop termination, the spike in the  direction is larger
+than the spike in the g direction. With the loop termination, the g spike is dominant. In the limit
+of large z, (21) shows that By goes to zero as the inverse third power of z. However this limit is
+only valid where B, is negligible. At z. = 0, (21) can be evaluated for B, exactly:12
+[1(kx6) - L-1(kcx6)] -
+(24)
+where L, is a modified Struve function.7 The small b/α limit is
+By = -ikx
+(25)
+The large b/α limit can be expressed as an asymptotic series in inverse powers of b/入. Since the
+position of the maximum in By is very close to the end of the wiggler, an accurate sense of the
+end spike magnitude can be found by evaluating these formulas for By at z = 0.
+The strength of an infinite wiggler is
+μoibk?
+K'(kxb),
+IBI ~
+(26)
+and since kxb is usually greater than unity. [B| is proportional to exp(-kx6). However, (24) shows
+that for b/> greater than one, the end spike decreases as an inverse power of b. Thus the ratio of
+the end spike amplitude to the wiggler amplitude incrcascs exponentially for large b/>. This ratio
+is graphed in Figure 8.
+Section 4--Flared Wigglers
+The wiggler entrance field can be shaped by fiaring the winding radius b outwards as a
+function of z at the cntrance of the wiggler magnet. Since Bl is proportional to exp(-kxb), if b
+is increased from some b, in the ccntral, constant magnitude section of the wiggler to
+
+--- PAGE 8 ---
+bf ~ bi
+- In R
+(27)
+k>
+at the end of the wiggler, then the ratio of the end field strength to the central ficeld strength is
+approximately R. Clearly the radius must not be increased too rapidly, or thc helical symmetry
+of the wiggler will be destroyed. Without helical symmetry in the flare, the wiggler will effectively
+terminate at the small, b  b; end of the flare, and the spiral character of the wiggler field in the
+entranceregion will be lost.
+Even when the radius is increased siowly, the range of values of b: for which this technique
+is effective is limited by the end spike discussed in Section 3. For values of b,/X greater than
+one, the end spike will mask the desired wiggler field. Thus in order to achieve a large wiggler
+amplitude reduction factor R the constant radius section of the wiggler must have a value of b;/>
+small enough so that the value of by /X, as defined by (27), is less than one. Since bi/X is often
+not small, this condition effectively limits the size of the the wiggler amplitude reduction factor
+R. Figure 9a graphs the field of a flared wiggler with an appropriately small value of b:/>, while
+Figure 9b graphs the field of flared wiggler with a larger value of b:/X. In both cases R = 1/100
+and bf was determined by (27). The figures show that even when the b /> condition is met, there
+is still a significant perturbation at the end of the wiggler. Increasing the number of periods in
+the flare does not remove the problem.
+Section 5--Staggcred Termination Wigglers
+By slowly decreasing the current at the wiggler end, the magnetic field can be made to
+follow a desired profile. Loop terminators like those shown in Figure 2 inserted every half period
+are used to reduce the curent in discrete steps. The configuration is drawn in Figure 10. The
+are controlled by individual external loads. If the impedance of each load is greater than the
+freely. Typically a reactance of ten milli-ohms is sufficient. The fields from a wiggler with a six
+period termination region for two different values of b/X are shown in Figure ll. This method
+works so long as the wiggler meets the criterion that b/> is less than one. Since there is no flare,
+this criterion is much less restrictive than in the case of a flared wiggler. Advantages of this method
+include smooth. adjustabie ficid profiles, and ease of fabrication.
+Section 6--Conclusions
+The field of a finite wiggler has a number of undesirable features not present in an infinite
+wiggler. Careful attention to the wiggler end region and to the wiggler termination is necessary
+to mitigate these features For a limited range of wiggler configurations, flaring the wiggler end
+outward produces an adequately smooth entrance. Gradually dccrcasing the wiggler current at the
+wiggler end produces a smooth cntrance over a wider rangc of paramcters.
+
+--- PAGE 9 ---
+Acknowledgments
+This work was supported in part by the National Science Foundation and in part by the
+Heriz Foundation. Macsyma is supported by NASA, ONR, IDOF, and USAF.
+
+--- PAGE 10 ---
+References
+1 Kroll, N., W. McMullin, Phys Rev. A. 17, 300 (1978).
+2 Friedland, L., Phys Fluids 23. 2376 (1980).
+3 Fajans, J., G. Bekefi, B. Lax, IEEE Conference on Plasma Science, Ottawa. (May 17-19, 1982).
+4 Vallier, L., J.M. Buzzi, Bull American Physical Society. 27, 8 (Oct. 1982).
+.5 Kincaid, B., J. Appl. Phys. 48, 2684 (1977).
+6 Blewett, J., R. Chasman, J. Appl. Phys. 48, 2692 (1977).
+-7 Handbook of Mathemaical Functions Abramowitz, M., I. Stegun, eds. National Bureau of Standards,
+Washington,(1972).
+8 Jackson, J.D., Classical Electrodynamics Wiley, New York, 107 (1975).
+9 Diament, P., Physical Review A. 23, 2539 (1981).
+10 Pavelle, R., et al, Scientifc American. 245, 130 (1981).
+11 Buzzi, J.M., K. Felch, & L. Vallier, Etude du Champ Magnetique Produit par une Double Helice
+PMI 1008. Laboratoire de Physique des Milieux lonises, Ecole Polytechnique, France, (1980)
+12 Gradshteyn, I.S., IM. Ryzhik, Table of Integrals, Series and Products Academic Press, New York,
+426 (1980).
+Massachusetts Institute of Technology. Cambridge, MA, (1982).
+
+--- PAGE 11 ---
+Figure 1. Cylindrical Coordinate Space, (r, $, z)
+Current flows only in a current sheetat rb.
+Figure 2. Loop Termination Wiggler
+Helical windings are 
+,and
+,Loop Termination is
+Figure 3. Wiggler System
+Every wiggler has 2M periods, and the wiggler centers are separated by 2N>.
+Figure 4a. Wiggler End Fields
+, 入 = 3.3cm, b = 1.65cm. Note that the By
+end spike is larger than the B, end spike. With b/>  .5, the magnitude of the spike is 30 percent larger
+than the magnitude of the wiggler.
+Figure 4b. Wiggler End Fields
+B.
+入=3.3cm,b=3.3cm.Withb/入=1,themagnitudeoftheend
+spike is 5 times greater than the magnitude of the wiggler.
+Figure 5a. enl, fni vs. n
+Normalized m  1 Fourier coefficients for a typicai
+wiggler.  = en1, - = fni, 入 = 3.3cm, b = 2cm. The peak in fnr for large n contains the infinite wiggler
+terms. All other terms are due to the finite length of the wiggler.
+Figure Sb. enm vs. n,m
+Normalized Fourier coefficients for a typical wiggler.
+10
+
+--- PAGE 12 ---
+Figure 6. Lead Termination Wiggler
+Helical windings are
+,and
+,Lead Termination is
+Figure 7. B, vs. z for two types of teminations
+Loop Termination Wiggler,
+:Lead Termination Wiggler. The Lead
+Termination Wiggler suffers from a larger end spike and a slowly decaying bias.
+Figure 8.End Spike normalized by wiggler magnitude vs.b/入
+greater than one.
+Figure 9a. B vs. z for a fared wiggler.
+.By
+Bdesired
+B|actual
+,入=3.3cm,final b=.55cm,entrance
+b = 2.97cm. The flare satisfies the condition b/X < 1. The field follows the desired linearly increasing field
+reasonably well with a discrepancy at the beginning of the flare of about ten percent.
+Figure 9h. B vs. z for a flared wiggler.
+，Bactual
+，[B|desired
+入 = 3.3cm, final b  1.65cm, entrance b = 4.06cm. The flare does not satisfy the condition b/X < 1. The
+end discrepancy is about thirty percent.
+Figure 10a. Staggered Termination Wiggler
+Helical windings are
+, and
+, Terminations are
+Figure 10b. Staggered Termination Wiggler Equivalent Circuit
+Zw is half the impedance of a half period of the wiggler, Z. is the impedance of each terminator, and
+ZLn is the impedance of the external load of terminator n. By adjusting each ZLn, the currents in can be
+controlled. For simplicity, the helix has been untwisted.
+11
+
+--- PAGE 13 ---
+Figure 1la.B vs.zfora Staggered Termination Wiggler
+，B|actual
+,入=3.3cm,b==.55cm.
+Figure 11b.B vs.zfor a Staggered Termination Wiggler
+,Bu
+[Blactual
+A = 3.3cm, b =- 1.65cm. The field follows the desired linearly increasing field with no major discrepancies.
+The ripple in the increasing wiggler magnitude is about three percent of the final wiggler magnitude.
+12
+
+--- PAGE 14 ---
+Fajans
+
+--- PAGE 15 ---
+Fajans
+
+--- PAGE 16 ---
+ans
+OF PERIOD )
+WIGGLEF
+-M入
+
+--- PAGE 17 ---
+Fajans
+AMPLITUDE OF Bx, By FIELDS
+
+--- PAGE 18 ---
+q7.
+Fajans
+Fig.
+AMPLITUDE OF Bx,By FIELDS
+
+--- PAGE 19 ---
+Fajans
+
+--- PAGE 20 ---
+Fajans
+m=5
+lenm
+
+--- PAGE 21 ---
+Fajans
+
+--- PAGE 22 ---
+jans
+Faj
+
+--- PAGE 23 ---
+Fajans
+2.0
+IBIWIGGLER
+IBIPULSE
+
+--- PAGE 24 ---
+Fajans
+
+--- PAGE 25 ---
+Fajans
+
+--- PAGE 26 ---
+10a
+Fajans
+
+--- PAGE 27 ---
+10b
+Fajans
+.3
+t.2
+2237
+
+--- PAGE 28 ---
+1la
+Fajans
+
+--- PAGE 29 ---
+11b
+Fajans
+Fig.

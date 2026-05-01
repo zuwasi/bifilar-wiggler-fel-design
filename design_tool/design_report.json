@@ -1,0 +1,15 @@
+{
+	"WigglerPeriodCm":3.3,
+	"HelixRadiusCm":1.65,
+	"CurrentAmps":1.0e2,
+	"Periods":16,
+	"BOverLambda":0.5,
+	"Strategy":"Staggered",
+	"InfiniteFieldTesla":2.549167176456113e-3,
+	"InfiniteFieldGauss":2.549167176456113e1,
+	"KParameter":7.854782671789514e-3,
+	"EntranceSpikeRatio":0.3098674998855153,
+	"OvershootFactor":6.142670597752177e-2,
+	"EntranceRMSDeviation":0.27683972531721496,
+	"Recommendation":"Staggered preferred; flare marginal"
+}

@@ -1,0 +1,73 @@
+{
+  "paper": {
+    "title": "End effects of a bifilar magnetic wiggler",
+    "author": "J. Fajans",
+    "journal": "Journal of Applied Physics",
+    "volume": "55",
+    "issue": "1",
+    "pages": "43-50",
+    "year": 1984,
+    "doi": "10.1063/1.332846"
+  },
+  "sources": {
+    "local_pdf": "C:\\Amp_demos\\partical_lab\\83ja020_full.pdf",
+    "mit_record": "http://hdl.handle.net/1721.1/94767",
+    "ocr_transcript": "docs\\83ja020_ocr.txt"
+  },
+  "project_files": {
+    "package": "src\\BifilarWigglerModel.wl",
+    "notebook": "PaperNotebook.nb",
+    "build_script": "build_project.wls",
+    "audit_script": "proof_audit.wls",
+    "transcribed_equations": "docs\\transcribed_equations.md",
+    "plain_english_proof": "docs\\plain_english_proof.md"
+  },
+  "source_quality": {
+    "pdf_text_embedded": false,
+    "ocr_used": true,
+    "notes": "The PDF is scan-based. Abstract, section headings, and many figure captions were recovered well. Interior equations contain OCR noise and need manual transcription before full Mathematica implementation."
+  },
+  "verified_checks": [
+    {
+      "name": "Figure 9 flare-radius relation",
+      "method": "WolframScript numeric verification",
+      "details": {
+        "lambda_cm": 3.3,
+        "reduction_factor_R": 0.01,
+        "case_9a": {
+          "b_central_cm": 0.55,
+          "b_entrance_cm": 2.9686874763021116,
+          "caption_value_cm": 2.97
+        },
+        "case_9b": {
+          "b_central_cm": 1.65,
+          "b_entrance_cm": 4.068687476302111,
+          "caption_value_cm": 4.06
+        }
+      }
+    },
+    {
+      "name": "Eq. 24 exact spike formula",
+      "method": "Closed Bessel/Struve form cross-checked against direct Biot-Savart integral",
+      "details": {
+        "lambda_cm": 3.3,
+        "b_cm": 1.65,
+        "status": "verified in validation suite"
+      }
+    }
+  ],
+  "recommended_wolfram_symbols": [
+    "BesselI",
+    "BesselK",
+    "StruveL",
+    "NIntegrate",
+    "ListLinePlot",
+    "ListPlot3D",
+    "Association",
+    "Module"
+  ],
+  "implementation_notes": {
+    "modeling_strategy": "Safe recovered equations are encoded directly. Figure reproduction is started with a direct Biot-Savart polyline model of the bifilar helices, loop termination, lead termination, flare geometry, a simplified staggered-current ramp, and a Figure 5-style harmonic decomposition of the modeled field.",
+    "remaining_transcription_risk": "The full Section 2 coefficient set and the exact printed notation of several OCR-damaged formulas still need a manual transcription pass from page images."
+  }
+}

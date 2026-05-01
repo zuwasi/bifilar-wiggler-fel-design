@@ -1,0 +1,59 @@
+Proof Audit: End effects of a bifilar magnetic wiggler
+
+Summary:
+Passed = 8
+Failed = 0
+
+PASS: Figure 9a flare radius
+  detail = {
+	"computed_cm":2.9686874763021116,
+	"caption_cm":2.97
+}
+
+PASS: Figure 9b flare radius
+  detail = {
+	"computed_cm":4.068687476302111,
+	"caption_cm":4.06
+}
+
+PASS: Infinite field shrinks with radius
+  detail = {
+	"bOverLambdaSmall":0.5,
+	"bOverLambdaLarge":1.0
+}
+
+PASS: Lead termination carries more downstream bias than loop termination
+  detail = {
+	"leadMeanAbsBx":0.32769265463287833,
+	"loopMeanAbsBx":0.24768764848684302
+}
+
+PASS: Equation 24 exact form matches direct integral
+  detail = {
+	"exact":7.899040597586738e-6,
+	"integral":7.899040597587161e-6,
+	"difference":4.2351647362715017e-19
+}
+
+PASS: Figure 5 style spectrum peaks near expected infinite-wiggler harmonic
+  detail = {
+	"peakHarmonic":32,
+	"expectedHarmonic":32
+}
+
+PASS: Recovered f_n1 branch peaks near expected infinite-wiggler harmonic
+  detail = {
+	"peakFnmHarmonic":32,
+	"expectedHarmonic":32
+}
+
+PASS: Paper equation ledger is non-empty
+  detail = {
+	"equationCount":15
+}
+
+Manual-transcription coverage:
+  safe equations recovered = 15
+  remaining risk = full Section 2 coefficient set still needs manual image transcription
+
+Adversarial self-review: all implemented checks passed unless listed as FAIL above.
